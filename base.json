@@ -1,0 +1,23 @@
+{
+    "libros": [
+        {
+            "nombre": "El principito",
+            "autor": "Antoine de Saint-Exupéry",
+            "editorial": "Reynal & Hitchcock"
+        }
+    ],
+    "peliculas": [
+        {
+            "nombre": "Inception",
+            "director": "Christopher Nolan",
+            "año": 2010
+        }
+    ],
+    "videojuegos": [
+        {
+            "nombre": "The Legend of Zelda: Breath of the Wild",
+            "desarrollador": "Nintendo",
+            "plataforma": "Nintendo Switch"
+        }
+    ]
+}
